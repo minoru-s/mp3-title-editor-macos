@@ -1,0 +1,14 @@
+.DS_Store
+.vscode/
+.idea/
+__pycache__/
+*.pyc
+
+# Local build products
+build/
+outputs/
+
+# Codex working files and generated tests
+work/
+*.mp3
+*.mp3.*

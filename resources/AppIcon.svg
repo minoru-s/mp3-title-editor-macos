@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <defs>
+    <linearGradient id="bg" x1="120" y1="90" x2="890" y2="930" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#6D5DFB"/>
+      <stop offset="0.52" stop-color="#4B46E5"/>
+      <stop offset="1" stop-color="#2834B8"/>
+    </linearGradient>
+    <linearGradient id="wave" x1="310" y1="650" x2="610" y2="370" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFBE3F"/>
+      <stop offset="1" stop-color="#FF6B6B"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.15" cy="0.06" r="0.9">
+      <stop offset="0" stop-color="#FFFFFF" stop-opacity="0.28"/>
+      <stop offset="1" stop-color="#FFFFFF" stop-opacity="0"/>
+    </radialGradient>
+    <filter id="shadow" x="-30%" y="-30%" width="160%" height="170%">
+      <feDropShadow dx="0" dy="28" stdDeviation="26" flood-color="#10165C" flood-opacity="0.34"/>
+    </filter>
+  </defs>
+  <rect x="42" y="42" width="940" height="940" rx="224" fill="url(#bg)"/>
+  <rect x="42" y="42" width="940" height="940" rx="224" fill="url(#glow)"/>
+  <path d="M278 247h302c35 0 59 14 80 41l155 192c17 21 17 43 0 64L660 736c-21 27-45 41-80 41H278c-47 0-75-28-75-75V322c0-47 28-75 75-75Z" fill="#fff" filter="url(#shadow)"/>
+  <circle cx="674" cy="512" r="42" fill="#4D49E5"/>
+  <g fill="url(#wave)">
+    <rect x="298" y="455" width="34" height="114" rx="17"/>
+    <rect x="354" y="394" width="34" height="236" rx="17"/>
+    <rect x="410" y="338" width="34" height="348" rx="17"/>
+    <rect x="466" y="416" width="34" height="192" rx="17"/>
+    <rect x="522" y="370" width="34" height="284" rx="17"/>
+  </g>
+  <path d="M250 292h278" stroke="#fff" stroke-width="12" stroke-linecap="round" opacity="0.22"/>
+</svg>
